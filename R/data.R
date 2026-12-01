@@ -17,16 +17,19 @@
 priority_pathogens <- function() {
   data.frame(
 
-    pathogen = c("marburg", "ebola", "lassa","sars", "zika", "nipah"),
-    articles_screened = c(4460, 9563,5414,14929, 27491, 1970),
-    articles_extracted = c(42, 520,157,288, 574, 119),
+    pathogen = c("marburg", "ebola", "lassa","sars", "zika", "nipah", "mers"),
+    articles_screened = c(4460, 9563,5414,14929, 27491, 1970, 28136),
+    articles_extracted = c(42, 520,157,288, 574, 119, 282),
+
     doi = c(
       "10.1016/S1473-3099(23)00515-7",
       "10.1016/S1473-3099(24)00374-8",
       "10.1101/2024.03.23.24304596",
       "10.1101/2024.08.13.24311934",
       "10.1101/2025.07.10.25331254",
-      "10.64898/2026.03.19.26348815v1"
+      "10.64898/2026.03.19.26348815v1",
+      NA
+
     ),
     articles_file = c(
       "marburg_article.csv",
@@ -34,7 +37,8 @@ priority_pathogens <- function() {
       "lassa_articles.csv",
       "sars_articles.csv",
       "zika_articles.csv",
-      "nipah_articles.csv"
+      "nipah_articles.csv",
+      "mers_articles.csv"
     ),
     params_file = c(
       "marburg_parameter.csv",
@@ -42,7 +46,8 @@ priority_pathogens <- function() {
       "lassa_parameters.csv",
       "sars_parameters.csv",
       "zika_parameters.csv",
-      "nipah_parameters.csv"
+      "nipah_parameters.csv",
+      "mers_parameters.csv"
     ),
     models_file = c(
       "marburg_model.csv",
@@ -50,7 +55,8 @@ priority_pathogens <- function() {
       "lassa_models.csv",
       "sars_models.csv",
       "zika_models.csv",
-      "nipah_models.csv"
+      "nipah_models.csv",
+      "mers_models.csv"
     ),
     outbreaks_file = c(
       "marburg_outbreak.csv",
@@ -58,7 +64,8 @@ priority_pathogens <- function() {
       "lassa_outbreaks.csv",
       NA,
       "zika_outbreaks.csv",
-      "nipah_outbreaks.csv"
+      "nipah_outbreaks.csv",
+      NA
     )
   )
 }

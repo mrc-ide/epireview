@@ -1,3 +1,8 @@
+
+# epireview 1.4.10
+
+* Added MERS data
+
 # epireview 1.4.9
 
 Corrections to two Ebola Zaire strain parameters:
