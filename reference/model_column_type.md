@@ -51,6 +51,15 @@ model_column_type()
 #> $interventions_type
 #> <collector_character>
 #> 
+#> $model_uncertainty
+#> <collector_logical>
+#> 
+#> $model_spatial
+#> <collector_logical>
+#> 
+#> $model_spillover
+#> <collector_logical>
+#> 
 #> $code_available
 #> <collector_logical>
 #> 
